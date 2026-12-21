@@ -8,7 +8,7 @@ app.get("/", (c) => {
   return c.html(getPageHtml());
 });
 
-const RAW_BASE = "https://raw.githubusercontent.com/zhangbao20-sina/wloc/refs/heads/main/modules/";
+const RAW_BASE = "https://raw.githubusercontent.com/L0ngxhn/wlocnew/refs/heads/main/modules/";
 
 function installPage(appName, scheme) {
   return `<!doctype html>
